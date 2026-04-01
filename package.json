@@ -1,0 +1,21 @@
+{
+  "name": "taskflow-board",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --config vite.config.mjs",
+    "build": "vite build --config vite.config.mjs",
+    "preview": "vite preview --config vite.config.mjs"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.2.96",
+    "vue": "^3.3.4",
+    "vue-draggable-next": "^2.3.0",
+    "vuetify": "^3.3.14"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.4.0",
+    "vite": "^4.4.9"
+  }
+}
